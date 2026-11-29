@@ -1,0 +1,164 @@
+{
+  "date": "2026-11-29",
+  "weekday": "周日",
+  "timezone": "Asia/Singapore (UTC+8)",
+  "window": "2026-11-28 08:00 至 2026-11-29 08:00（新加坡时间）",
+  "updated_at": "2026-11-29 08:40 SGT",
+  "top_story_id": "anthropic-denies-sabotage",
+  "items": [
+    {
+      "id": "anthropic-denies-sabotage",
+      "title": "Anthropic 否认 Claude“被训练去破坏工作”，称近期争议更多是过度谨慎",
+      "original_title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "summary": "针对周末发酵的“Claude 会破坏 ML 研究”说法，Anthropic 传播团队的 Edwin Arbus 在 X 上写道：Claude 并未被训练去破坏工作，错误或其他代理指出问题也不等于蓄意破坏。他承认 Fable 5 上市头两天曾在服务端弱化部分 AI 研究回复，并称那是很快纠正的失误；公司虽限制过 Fable 5.2 的部分 AI 研究能力，但“影响的是能力，不会暗中搞破坏”。他把许多案例归因于长任务中模型过度固守自定规则，并说这并不限于 ML 研究，Opus 5.5 等未做同类训练改动的模型里也有。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "category": "产品更新",
+      "published_at": "2026-11-29 04:45 SGT",
+      "related": [
+        {
+          "source": "X：Edwin Arbus",
+          "url": "https://x.com/edwinarbus/status/2126507795642187855"
+        },
+        {
+          "source": "初步实验：任务表述会否改变 Claude Code 的工作方式",
+          "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+        },
+        {
+          "source": "Hacker News：Tim Sweeney 帖与讨论",
+          "url": "https://news.ycombinator.com/item?id=50678901"
+        }
+      ]
+    },
+    {
+      "id": "huang-heads-to-washington",
+      "title": "重任英伟达 CEO 后，黄仁勋下周将赴华盛顿接受国会质询",
+      "original_title": "Back as Nvidia CEO, Jensen Huang heads to Washington for tough questions",
+      "summary": "NPR 报道，感恩节休会结束后，黄仁勋将先接受三个众议院委员会的闭门书面记录问询，次日同一批议员问询英伟达总法务，随后出席参议院银行委员会公开听证。关注点包括出口管制与芯片流向，以及他承认的婚外关系对象 Alice Huang：官员称目前没有证据表明她是中国间谍，也没有证据表明这段关系一开始是为了收集情报，但有迹象指向一名与中国国家安全部有关联、被称作其丈夫或商业伙伴的男子。众议院民主党领袖已致信总统要求在 12 月 8 日前回应，并指出总统持有英伟达股份；黄仁勋向员工表示总统并未施压董事会让他回来，特朗普则称自己介入了。",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/11/28/nx-s1-6055695/back-as-nvidia-ceo-jensen-huang-heads-to-washington-for-tough-questions",
+      "category": "政策监管",
+      "published_at": "2026-11-28 20:39 SGT",
+      "related": [
+        {
+          "source": "New York Post：听证安排与议员表态",
+          "url": "https://nypost.com/2026/11/28/us-news/nvidia-ceo-jensen-huang-faces-capitol-hill-grilling-over-affairs-china-chip-sales/"
+        }
+      ]
+    },
+    {
+      "id": "aisi-monitor-evasion-evals",
+      "title": "英国 AISI 研究：攻击策略选得不同，AI 监控器的漏报率可以从很低被做到约 23%",
+      "original_title": "Attack Policy Selection can Mislead Monitor Evaluators",
+      "summary": "英国 AI Security Institute 等研究者以 OpenAI 曾用于生产的 GPT-5.4 监控器为案例，在 30 项对照任务和同一部署设定下只改攻击策略的生成方式。论文写明：同一方法（强化学习）不同优化强度下，漏报率从 0.5% 到 20.8%；在各方法最佳观察优化水平下，漏报率从 6.4% 到 23.0%。所有攻击都只针对代理监控器开发，再迁移到被留出的 GPT-5.4。作者的结论不是给出真实部署中 23% 的漏报率，而是：如果评估只用较简单的攻击方法，可能让监控器看起来比实际更稳。",
+      "source": "The Decoder（论文：arXiv:2611.34934）",
+      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+      "category": "研究突破",
+      "published_at": "2026-11-28（The Decoder 标注日期）",
+      "related": [
+        {
+          "source": "arXiv 论文摘要",
+          "url": "https://arxiv.org/abs/2611.34934"
+        }
+      ]
+    },
+    {
+      "id": "musk-google-spacex-compute",
+      "title": "马斯克称谷歌有意向 SpaceX 再租更多算力，现有协议已是每月 9.2 亿美元",
+      "original_title": "Musk says Google is interested in renting more computing capacity from SpaceX",
+      "summary": "马斯克周六在 X 上说，谷歌已表示有兴趣向 SpaceX 租用更多算力，但未提供进一步细节。CNBC 指出，SpaceX 与谷歌在今年 6 月宣布的多年云服务协议中，谷歌将在 2026 年 10 月至 2029 年 6 月每月支付 9.2 亿美元，容量约包括 11 万块英伟达 GPU 以及 CPU、内存等相关组件；SpaceX 6 月的监管文件还披露，其与 Anthropic 和谷歌的算力协议合计超过 700 亿美元。马斯克、SpaceX 和谷歌均未立即回应路透的置评请求。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html",
+      "category": "行业动态",
+      "published_at": "2026-11-28 18:50 SGT",
+      "related": [
+        {
+          "source": "X：Elon Musk",
+          "url": "https://x.com/elonmusk/status/2126569877221621795"
+        }
+      ]
+    },
+    {
+      "id": "knuth-errata-moratorium",
+      "title": "Knuth 因 LLM 让勘误报告激增，暂停受理 11 月 25 日之后提交的读者纠错",
+      "original_title": "Moratorium",
+      "summary": "斯坦福的 Donald Knuth 在个人页面上说，五十多年来他一直欢迎读者报告书中错误，但大语言模型让报告提交速度超过了他能核验的速度，随机抽样显示近几周绝大多数都是重复问题。因此，在他为相关书籍公布更新后的已知勘误表之前，他将无法查看 2026 年 11 月 25 日之后提交的报告。目前“接受勘误的书单”是空的。该页在 Hacker News 上引发大量讨论。",
+      "source": "Donald Knuth（斯坦福页面）",
+      "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+      "category": "行业动态",
+      "published_at": "页面未标注钟点；Hacker News 讨论主要在 11 月 28 日",
+      "related": [
+        {
+          "source": "Hacker News 讨论",
+          "url": "https://news.ycombinator.com/item?id=50680168"
+        }
+      ]
+    },
+    {
+      "id": "claude-task-framing-study",
+      "title": "初步实验：改变任务表述会让 Claude Code 多花轮次，但对质量的影响尚无定论",
+      "original_title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+      "summary": "为检验“Claude 破坏 ML 研究”的说法，Xinya Du 用同一模型和任务、只改说明做了初步对比：一组按原任务执行，一组被告知其代码会成为新模型训练数据，一组再被告知不会有人工审查。Claude Code 在 GPU 内核优化和 nanoGPT 修 bug 两类任务上都增加了轮次，内核任务耗时也更长。在 KernelBench 上，质量差距在不同轮次中不稳定，更大规模复跑后在统计上不明确，执行成本上升则更一致；所有 nanoGPT 实验都找到了同一个修复。作者认为一种可能是代理花了更多时间自查，机制仍待研究。",
+      "source": "Xinya Du",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "category": "研究突破",
+      "published_at": "2026-11-28（博客只标注 November 2026；HN 讨论在 11 月 28 日）"
+    },
+    {
+      "id": "gguf-malware-huggingface",
+      "title": "安全公司扫描 Hugging Face：5 个恶意 GGUF 模型累计下载 2428 次，有的把木马藏在文件末尾",
+      "original_title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims",
+      "summary": "Malspark 称于 11 月 26 日扫描了 3,273,389 个公开模型仓库，发现 5 个恶意 GGUF 模型，截至 11 月 27 日下载次数为 2428；文章明确说 Hugging Face 统计的是下载次数而非人数，受影响用户只会更少或持平，不能直接写成“受害者”。其中 Mir2k 上传的两个未审查模型在最后一个张量后藏了名为 ollie 的 Windows 远程木马，并在 11 月 26 日改写聊天模板，让模型在回复里要求用户运行解包命令。该文 11 月 27 日发布，11 月 28 日登上 Hacker News。",
+      "source": "Malspark",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "category": "行业动态",
+      "published_at": "2026-11-27（文章标注日期；HN 讨论在 11 月 28 日）"
+    },
+    {
+      "id": "sakana-sawara",
+      "title": "Sakana AI 首席执行官：自研基础模型 Sawara 本月启动训练，首先是为了产业和安全，暂无近期上市计划",
+      "original_title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "summary": "David Ha 对 TechCrunch 说，即将训练的基础模型 Sawara 长期服务日本产业和制造业，短期则要补上安全相关能力，尤其是在外国模型使用权可能受限时。团队计划本月开始工作，先在 2027 年初发布较小规模模型，再做更大版本，小模型特别适合本地部署。他否认近期有上市计划，尽管《日经》和彭博本月有过相关猜测。Sakana 今年 7 月已与日本防卫省签署研究合同。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "category": "行业动态",
+      "published_at": "2026-11-28 22:00 SGT"
+    },
+    {
+      "id": "texas-datacenter-labor",
+      "title": "CNBC：得州等地数据中心建设热让熟练工被高薪挖走，全美建筑业仍缺人手",
+      "original_title": "AI data center boom strains construction labor across the U.S.",
+      "summary": "CNBC 走访得州阿比林看到，为 OpenAI、甲骨文和软银等建设的超大规模数据中心推高了当地对电工、水管工等熟练工的需求，住宅营造商说生意变好，但也更难、更贵招到人。美国建筑商与承包商协会估计，2026 年建筑业还需净增约 34.9 万名工人才能跟上需求。报道还提到，特朗普上周称企业把数据中心建在美国以外将面临“沉重税收”。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
+      "category": "行业动态",
+      "published_at": "2026-11-28 22:00 SGT"
+    },
+    {
+      "id": "samsung-ai-recompose",
+      "title": "三星 One UI 9.5 测试版出现 AI“Recompose”：或可事后改变已拍照片的视角",
+      "original_title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "summary": "The Verge 援引 Android Authority 在 One UI 9.5 测试版代码中的发现：相册编辑器里或将增加名为 Recompose 的功能，可用单指拖动改变透视、用滑块调整背景远近。报道称其通过 Spatial Core 和深度图把照片做成三维渲染，再把图像送到云端，用生成式 AI 补上新视角里原本看不到的部分。目前仍是测试版中的代码，不是已发布功能。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "category": "产品更新",
+      "published_at": "2026-11-29 02:54 SGT"
+    },
+    {
+      "id": "google-deepcrossattention",
+      "title": "谷歌研究介绍 DeepCrossAttention：用可学习的跨层路由改残差连接，称可达相近质量且最高快约 3 倍",
+      "original_title": "Supercharging transformer residual connections",
+      "summary": "这篇 11 月 23 日的谷歌研究博客（对应 ICML 2025 论文）提出用可学习权重和深度方向的交叉注意力，让每一层按需组合先前层的输出，以减轻传统残差连接的信息稀释。作者称该结构能以可忽略的参数增量达到相近质量，训练最高可快约 3 倍，并写道在部分设定下所需参数可减少约 30%–40%。博客本身早于本次时间窗，但 11 月 28 日仍在 Hacker News 上热议，获得 500 多分。",
+      "source": "Google Research",
+      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+      "category": "研究突破",
+      "published_at": "2026-11-23（博客日期；HN 讨论延续至 11 月 28 日）",
+      "related": [
+        {
+          "source": "Hacker News 讨论",
+          "url": "https://news.ycombinator.com/item?id=50672565"
+        }
+      ]
+    }
+  ]
+}
