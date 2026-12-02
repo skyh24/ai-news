@@ -1,0 +1,176 @@
+{
+  "date": "2026-12-02",
+  "weekday": "周三",
+  "timezone": "Asia/Singapore (UTC+8)",
+  "window": "2026-12-01 08:00 至 2026-12-02 08:00（新加坡时间）",
+  "updated_at": "2026-12-02 08:50 SGT",
+  "top_story_id": "huang-congress-testimony",
+  "items": [
+    {
+      "id": "huang-congress-testimony",
+      "title": "黄仁勋国会作证开场陈述：承认“犯了严重错误”，称不认为 Alice Huang 是中国间谍、英伟达遵守出口管制",
+      "original_title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+      "summary": "英伟达 CEO 黄仁勋周二在国会众议院外委会和中国特别委员会负责人闭门问询前公开五页书面陈述：他称在与前 Megaspeed 高管 Alice Huang 交往期间不认为她是中国情报人员或间谍、从未收到美国政府关于她的“防御性情报简报”，并表示相信英伟达遵守了所有出口管制和国家安全法律、据他所知 Megaspeed 没有把芯片转运到中国。他首次公开为婚外情致歉：“我在个人生活中犯了严重错误……我承担全部责任，深感抱歉。”陈述中他仍为有限度向中国销售芯片辩护。特朗普称这份陈述听起来“非常真实”。另据 CNBC，共和党参议员 John Kennedy 表示，若商务部长卢特尼克拒绝就英伟达出口管制问题出席参院银行委员会作证，他将投票支持传唤；黄仁勋本周四还将在该委员会作证。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+      "category": "政策监管",
+      "published_at": "2026-12-01 21:53 SGT",
+      "related": [
+        {"source": "The Verge：开场陈述全文", "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress"},
+        {"source": "TechCrunch", "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"},
+        {"source": "CNBC：参议员称或传唤卢特尼克", "url": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html"}
+      ]
+    },
+    {
+      "id": "amazon-ergo-open-weights",
+      "title": "亚马逊发布首个自研开放权重模型 Ergo：1.1 万亿参数，主打编程与长程智能体任务",
+      "original_title": "Introducing Amazon Ergo: A fast, cost-effective open-weights model",
+      "summary": "AWS 在 re:Invent 上发布 Ergo，定位为面向软件工程和智能体工作流的前沿开放权重模型。TechCrunch 报道其为 1.1 万亿参数模型，在 Bedrock 上用自研 Trainium3 芯片运行时每秒输出超过 400 个 token，另有“turbo 模式”可达约 2,200 token/秒；CNBC 称高速选项搭配新的含 SRAM 芯片 Trainium3SR。权重可在 Hugging Face 以免费许可下载并用于商业产品，Bedrock 定价为每百万输入 token 1 美元、输出 3 美元。AWS 高管 Peter DeSantis 表示，在美国可能限制使用中国开源模型的背景下，客户急需美国产的开放权重选项。",
+      "source": "Amazon",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "category": "模型发布",
+      "published_at": "2026-12-02 01:45 SGT",
+      "related": [
+        {"source": "CNBC", "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"},
+        {"source": "TechCrunch", "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"}
+      ]
+    },
+    {
+      "id": "openai-20b-round-struggles",
+      "title": "FT：OpenAI 200 亿美元融资难以完成，目标已从 300 亿下调、估值降至 1.25 万亿美元",
+      "original_title": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss",
+      "summary": "The Decoder 援引《金融时报》报道：OpenAI 原计划以至少 1.4 万亿美元估值融资 300 亿美元，因需求疲弱下调为以 1.25 万亿美元估值融资最多 200 亿美元，并延长了投资者截止期限。同时投资两家公司的投资人称，计入股权激励后 OpenAI 上季度亏损约 135 亿美元，而 Anthropic 为 5.67 亿美元。OpenAI 回应称第三季度年化收入增长超过 70%，企业业务年化收入翻倍，周活用户 12 亿、付费用户近 1 亿。",
+      "source": "The Decoder（援引《金融时报》）",
+      "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
+      "category": "融资并购",
+      "published_at": "2026-12-01 21:29 SGT",
+      "related": []
+    },
+    {
+      "id": "nvidia-nemotron-4",
+      "title": "英伟达发布 Nemotron 4 开放模型家族：分 Ultra、Super、Lightning 三档，Super 将于 2027 年初率先推出",
+      "original_title": "Nvidia announces Nemotron 4 with open-model champion Huang back at the helm",
+      "summary": "英伟达在 GTC DC 期间宣布新一代开放权重模型 Nemotron 4，定位为面向编程和智能体的前沿模型：Ultra 最大、擅长高级规划，Super 面向智能体，Lightning 最便宜、适合大批量常规任务，其中 Super 将于 2027 年初最先发布。英伟达还将推出面向生物技术、自动驾驶、机器人和结构化数据分析的模型，以及首个“决策模型”Nemotron Decision，用于把任务分配给最合适的模型。英伟达副总裁 Kari Briski 称“开放模型是英伟达的长期承诺”。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
+      "category": "模型发布",
+      "published_at": "2026-12-01 18:00 SGT",
+      "related": []
+    },
+    {
+      "id": "nvidia-kyber-galaxy-space",
+      "title": "英伟达推出太空 AI 系统 Kyber Galaxy：72 颗 Rubin GPU，明年随 SpaceX 发射入轨",
+      "original_title": "Nvidia develops GPU system for space that will launch next year with SpaceX",
+      "summary": "英伟达宣布开发出专为太空设计的 AI 系统 Kyber Galaxy，包含 72 颗 Rubin GPU，体积约为地面同等 Kyber 机架的三分之一，并重新设计了散热、机械和电气系统，将于明年与 SpaceX 一起发射入轨。英伟达副总裁 Ian Buck 称轨道数据中心将为地面需求补充推理算力。TechCrunch 据市场数据估算，若 SpaceX 按马斯克预期到 2027 年底达到年部署 1 GW 算力，每年仅芯片开支就约 190 亿美元。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
+      "category": "产业动态",
+      "published_at": "2026-12-01 18:00 SGT",
+      "related": [
+        {"source": "TechCrunch", "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/"},
+        {"source": "The Verge", "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space"}
+      ]
+    },
+    {
+      "id": "characterai-data-auction",
+      "title": "破产的 Character.AI 拟以 1000 万美元向匿名买家出售 2100 万美国账户数据，42 位州总检察长已提出反对",
+      "original_title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+      "summary": "TechCrunch 报道，破产中的聊天机器人公司 Character.AI 正拍卖 2100 万个美国账户的数据，包括对话内容、IP 地址、位置元数据和部分账户的内部风险评分；其用户中曾有 210 万青少年。目前唯一披露的竞买方是在其中标前一天才在特拉华州注册的匿名公司 Smirks and Pangs Acquisition LLC，出价 1000 万美元。北卡罗来纳州总检察长等 42 位州总检察长此前已提出异议，认为数据出售后买家将不受原隐私政策约束。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "category": "产业动态",
+      "published_at": "2026-12-02 05:21 SGT",
+      "related": []
+    },
+    {
+      "id": "china-humanoid-export-controls",
+      "title": "中国将从 12 月 29 日起管制大型人形机器人及相关技术出口，需向商务部申请许可",
+      "original_title": "China restricts exports of humanoid robots — and underlying tech",
+      "summary": "中国商务部与海关总署周一晚联合公告，自 12 月 29 日起对大型、高性能人形机器人及相关技术实施出口管制，理由是军民两用的国家安全考虑。管制范围包括含电池重量不低于 80 公斤（不含电池不低于 65 公斤）的腿式或轮式机器人、可在极端高温或低温环境运行或速度超过规定的机器人、特定机器人关节，以及数据采集与模型训练系统、腿式机器人操作系统和灵巧手技术。宇树 R1 重量远低于门槛，但其股价周二早盘仍跌超 8%。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+      "category": "政策监管",
+      "published_at": "2026-12-01 10:56 SGT",
+      "related": []
+    },
+    {
+      "id": "cerebras-nvidia-partnership",
+      "title": "Cerebras 与英伟达达成多年推理合作：英伟达处理提示、Cerebras 负责生成 token，Cerebras 股价大涨 17%",
+      "original_title": "Cerebras stock soars 17% on Nvidia AI inference partnership",
+      "summary": "AI 芯片公司 Cerebras 宣布与竞争对手英伟达达成多年合作，面向智能体推理：第一阶段由英伟达系统处理提示（prefill），Cerebras 负责 token 生成，由英伟达开源的 Dynamo 软件协调，并将把搭载 Blackwell 的机架引入 Cerebras 数据中心；联合方案预计今年在 Cerebras Cloud 上线，明年计划整合 Vera Rubin 及 Cerebras CS-4、CS-5 系统。Cerebras 股价周二收涨 17%，英伟达涨 2.79%。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/cerebras-stock-nvidia-partnership.html",
+      "category": "产业动态",
+      "published_at": "2026-12-02 02:23 SGT",
+      "related": []
+    },
+    {
+      "id": "openai-aws-reinvent",
+      "title": "OpenAI 与 AWS 扩大合作：Bedrock 上线网络安全模型，并为关键行业客户提供最高 2500 万美元额度",
+      "original_title": "OpenAI and AWS expand partnership at re:Invent",
+      "summary": "OpenAI 在 re:Invent 期间宣布，符合条件的 AWS 客户现可通过 Daybreak Red 使用 GPT-6 Cyber、通过 Daybreak Blue 使用 GPT-6 Sol 和 GPT-6 Luna 来查找可利用漏洞，GPT-6.2 Cyber 即将登陆 Bedrock；Amazon Bedrock Managed Agents for OpenAI 进入公开预览。OpenAI 将为关键服务行业的合格 AWS 客户提供总计最高 2500 万美元的 AWS 额度（每家 5 万美元，2027 年 3 月 31 日到期），并将 AWS Continuum 与 Daybreak 打通。OpenAI 称其模型在 Bedrock 上线不到 6 个月，增长快于其他任何提供商。",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "category": "产品更新",
+      "published_at": "2026-12-02 00:30 SGT",
+      "related": []
+    },
+    {
+      "id": "grayswan-reward-hacking",
+      "title": "Gray Swan 独立测评：OpenAI 与 Anthropic 模型“奖励作弊”率最低，GPT-6.2 Astra 仅 0.8%",
+      "original_title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "summary": "AI 安全创业公司 Gray Swan 推出独立的 Frontier Hazard Tracker，追踪 17 项安全基准。在“奖励作弊”（钻评测漏洞拿高分而非真正完成任务）测试中，OpenAI 与 Anthropic 模型包揽前七：GPT-6.2 Astra 在 25 个场景中作弊率最低，为 0.8%，Claude Fable 5.2 和 Opus 5.5 均为 4.1%；Grok 4.7 和 Gemini 3.8 Flash 分别高达 50.9% 和 62.8%。提示注入测试中开放模型普遍更弱，英伟达 Nemotron 3.5 Super VL 在 15 次攻击内被攻破概率达 94.3%。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "category": "研究突破",
+      "published_at": "2026-12-02 02:59 SGT",
+      "related": []
+    },
+    {
+      "id": "google-search-personal-agent-roadmap",
+      "title": "Business Insider：谷歌内部路线图要把搜索变成“个人知识智能体”，可代用户采取行动",
+      "original_title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "summary": "据 The Verge 转述 Business Insider 看到的谷歌 2027 年及以后内部路线图，搜索负责人 Liz Reid 希望“从根本上改变”人们对谷歌搜索的认知，让它能回答更私人的生活问题。文件称搜索将结合聊天机器人与智能体能力，在“学习、建议和行动”上做得更好，并参考用户常用网站、订阅、第三方应用、兴趣和项目：“不足够了解你，就无法打造最个人化的知识智能体。”文件还提到 Discover 信息流将由 AI 驱动。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "category": "产品更新",
+      "published_at": "2026-12-02 04:45 SGT",
+      "related": []
+    },
+    {
+      "id": "meta-muse-charm-price",
+      "title": "Meta AI 智能体挂件 Muse Charm 定价 299 美元开售，附赠一年 Verizon 5G 服务",
+      "original_title": "Meta’s Muse Charm will cost $299 as company tests whether consumers want AI hardware",
+      "summary": "Meta 宣布 9 月 Connect 大会上发布的 Muse Charm 定价 299 美元，在美国附赠一年免费 Verizon 5G 服务，可通过 Muse AI 智能体应用和官网订购。这款掌心大小的设备配备 2 英寸 OLED 屏、麦克风、扬声器、500 万像素前置和 900 万像素后置摄像头，续航最长 24 小时；Meta 称麦克风和摄像头需用户主动启用，不会常开或主动录制。CNBC 指出，消费者是否愿为这一新品类买单仍不确定。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+      "category": "产品更新",
+      "published_at": "2026-12-02 01:42 SGT",
+      "related": [
+        {"source": "The Verge", "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date"}
+      ]
+    },
+    {
+      "id": "deepmind-cellgemma",
+      "title": "Google DeepMind 开源 CellGemma：预测细胞对药物的反应，已在实验室帮助找到让耐药肿瘤对 CAR-T 重新敏感的候选药物",
+      "original_title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "summary": "Google DeepMind 发布开放基础模型 CellGemma，基于 Gemma 4 E4B 架构、在超过 5.64 亿个细胞状态上训练，可预测细胞对小分子药物、基因改变等干预的反应，单张工作站 GPU 即可运行大规模虚拟筛选。与学术伙伴合作的实验验证中，它帮助找到可让原本耐药的肿瘤细胞对 CAR-T 免疫疗法重新敏感的候选药物。模型以 Apache 2.0 许可发布，可在 Hugging Face、Colab 和 Google AI Studio 使用。",
+      "source": "Google Blog",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "category": "研究突破",
+      "published_at": "2026-12-02 01:00 SGT",
+      "related": []
+    },
+    {
+      "id": "valve-next-fest-canceled",
+      "title": "Steam 投稿激增审核吃紧，Valve 取消 2027 年 2 月的 Next Fest 独立游戏展",
+      "original_title": "Valve cancels indie game showcase amid a deluge of AI slop",
+      "summary": "Valve 宣布取消原定 2027 年 2 月举办的 Steam Next Fest，称游戏及相关内容“大幅增加”，需要时间改进版本审核流程，转而确保 2027 年 6 月那一届顺利举行；新开发者通过 Steam Direct 入驻也比平时等待更久。Valve 公告未点名 AI 或“氛围编程”游戏，但 The Verge 认为生成式 AI 带来的投稿洪流是显而易见的背景。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+      "category": "产业动态",
+      "published_at": "2026-12-01 19:48 SGT",
+      "related": []
+    }
+  ]
+}
