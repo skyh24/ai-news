@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-03",
+  "weekday": "周四",
+  "timezone": "Asia/Singapore (UTC+8)",
+  "window": "2026-12-02 08:00 至 2026-12-03 08:00（新加坡时间）",
+  "updated_at": "2026-12-03 08:12 SGT",
+  "top_story_id": "huang-admits-diversion",
+  "items": [
+    {
+      "id": "huang-admits-diversion",
+      "title": "议员称黄仁勋闭门作证时承认部分英伟达芯片曾被转运至中国；司法部长称英伟达不是刑事调查对象",
+      "original_title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+      "summary": "黄仁勋周二在众议院外委会和中国特别委员会负责人面前接受了约 11 小时闭门问询。外委会民主党首席议员 Meeks 称，黄仁勋宣誓后承认“现在同意部分英伟达芯片曾被转运到中国”，与他此前否认转运的说法不同；英伟达总法律顾问 Tim Teter 周三接受同一批议员问询时，司法部长 Blanche 表示英伟达不是相关芯片非法销售刑事调查的对象。黄仁勋本周四还将在参院银行委员会公开作证。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+      "category": "政策监管",
+      "published_at": "2026-12-02 18:11 SGT",
+      "related": [
+        {
+          "source": "CNBC（Teter 作证、Blanche 表态）",
+          "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html"
+        },
+        {
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
+        }
+      ]
+    },
+    {
+      "id": "nsa-pqc-advisory",
+      "title": "美国国家安全局建议国家安全系统“立即加速”迁移到后量子密码，称前沿 AI 公司已披露影响部分现用密码系统的发现",
+      "original_title": "NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems",
+      "summary": "这是 AI 实验室密码学发现事件的新进展：NSA 发布公告和题为“Immediate Actions to Push Toward Post-Quantum”的指南，称前沿 AI 公司已向美国政府负责任地披露了影响部分现用密码系统安全的新发现，这一威胁叠加量子计算风险，要求清点密码依赖并优先落实 CNSA 2.0。CNBC 援引 NSA 称这些发现不构成迫在眉睫或大范围的威胁；该公告登上 Hacker News 首页第一，约 1500 分。",
+      "source": "NSA",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "category": "政策监管",
+      "published_at": "2026-12-02",
+      "related": [
+        {
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html"
+        },
+        {
+          "source": "Filippo Valsorda 解读",
+          "url": "https://words.filippo.io/nsa-advisory/"
+        },
+        {
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50730738"
+        }
+      ]
+    },
+    {
+      "id": "gemini-4-live",
+      "title": "谷歌发布 Gemini 4 Live 与 Gemini 4 Live Translate：首次出声延迟降至上一代的三分之一以下，支持 70 多种语言实时翻译",
+      "original_title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+      "summary": "谷歌称 Gemini 4 Live 的首次音频响应速度比 Gemini 3.8 Live 快 3 倍以上，并可选高思考档位，向开发者开放 2000 多种预设声音、声音定制复刻和“主动视频”（盯着摄像头或屏幕画面，在变化时主动提醒）；Live Translate 在 70 多种语言中把翻译起始时间缩短近一半。即日起在 Gemini 应用、谷歌翻译和 AI Studio 推出，也将用于 12 月 10 日发布的智能眼镜。",
+      "source": "Google Blog",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "category": "模型发布",
+      "published_at": "2026-12-03 01:00 SGT",
+      "related": [
+        {
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+        },
+        {
+          "source": "Ars Technica",
+          "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/"
+        }
+      ]
+    },
+    {
+      "id": "aws-claude-on-prem",
+      "title": "AWS 与 Anthropic：企业首次可在自有数据中心运行 Claude，经 AI Factories 与 Bedrock 提供",
+      "original_title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "summary": "在 re:Invent 上，AWS 与 Anthropic 宣布 Claude 将通过 AWS 托管的本地化方案 AI Factories 和 Bedrock 部署到客户自己的数据中心，并推出 Claude Managed Agents for Amazon Bedrock。新版 Nitro v7 硬件隔离工作负载，提示词、输出和上传文件对 AWS 和模型方均不可见，亚马逊称这是 Anthropic 首次同意本地部署 Claude 的原因之一。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "category": "产品更新",
+      "published_at": "2026-12-02 22:00 SGT"
+    },
+    {
+      "id": "openai-dots-plus",
+      "title": "OpenAI 常驻智能体 Dots 开放给 20 美元/月的 ChatGPT Plus，并上线欧洲经济区、英国和瑞士",
+      "original_title": "OpenAI just dropped the cost of Dots by $80 a month",
+      "summary": "9 月推出的 Dots 此前只在起价 100 美元/月的 Pro 及部分企业方案提供，现扩展到 Plus，并首次面向欧洲经济区、英国和瑞士用户；新增任务活动视图、可经 1Password 等密码管理器登录网站，美国 Plus 用户可用 ChatGPT Wallet 让 Dots 代为购物，ChatGPT 移动端也改版加入 Dots 标签页。OpenAI 同日宣布与 Salesforce 扩大合作，把 Salesforce 工作流接入 ChatGPT 和 Dots。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "category": "产品更新",
+      "published_at": "2026-12-02 22:30 SGT",
+      "related": [
+        {
+          "source": "OpenAI",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+        },
+        {
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+        },
+        {
+          "source": "OpenAI（Salesforce 合作）",
+          "url": "https://openai.com/index/expanding-our-salesforce-partnership"
+        }
+      ]
+    },
+    {
+      "id": "warren-wyden-nvidia-lutnick",
+      "title": "沃伦、怀登致信英伟达，质疑其停止单列新加坡营收是否为掩盖与 Megaspeed 的关系；卢特尼克同意 12 月 17 日公开作证",
+      "original_title": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
+      "summary": "即将出任参院银行委员会和财政委员会主席的民主党参议员沃伦和怀登在信中问英伟达：为何在联邦调查人员 2025 年 5 月开始调查 Megaspeed 后不再单独披露新加坡客户的数十亿美元营收，并索要其联邦报税资料。另据 CNBC，商务部长卢特尼克改口同意 12 月 17 日在参院银行委员会公开作证，称“我没什么可隐瞒的”。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html",
+      "category": "政策监管",
+      "published_at": "2026-12-03 02:57 SGT",
+      "related": [
+        {
+          "source": "CNBC（卢特尼克）",
+          "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html"
+        }
+      ]
+    },
+    {
+      "id": "instagram-ai-label",
+      "title": "Meta：未标注的逼真 AI 内容不再进入 Instagram 和 Facebook 推荐，AI 标注要求扩展到逼真图片",
+      "original_title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "summary": "Meta 把 AI 标注要求从逼真视频和音频扩展到逼真图片，并宣布“未标注的逼真 AI 内容”将不具备进入推荐的资格。Meta 的标准是：只要有人可能把它误认为真实照片、视频或录音，就需要标注；The Verge 指出效果取决于 Meta 能否识别未标注的 AI 内容。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "category": "政策监管",
+      "published_at": "2026-12-03 00:00 SGT",
+      "related": [
+        {
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+        }
+      ]
+    },
+    {
+      "id": "perplexity-ai-attack-postmortem",
+      "title": "Perplexity 公布复盘：11 月第一周挡下一场 AI 驱动的自主攻击，对方意图劫持其 Amazon Bedrock 账户",
+      "original_title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "summary": "Perplexity 称攻击者先花几天收集凭证，再密集尝试权限提升，目标是夺取可调用前沿模型的账户；攻击使用开源框架 Cairn，Perplexity 还找到一台暴露在公网的指挥控制服务器，从而看清整个行动。报告称至少另有两家未具名公司遭到类似攻击，Perplexity 已成功挡下。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "category": "研究突破",
+      "published_at": "2026-12-03 03:29 SGT"
+    },
+    {
+      "id": "sanders-ai-emergency",
+      "title": "桑德斯在参议院发言称 AI 是“国家紧急状态”，呼吁国会出手“防止人类灾难”",
+      "original_title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "summary": "桑德斯周三在参议院发言称，顶尖专家警告 AI 可能毁灭人类，而国会却放任其在没有最基本保障的情况下开发和部署；他大量引用 Bengio 和 Hinton 的观点，并提到美国今年 47 项与 AI 数据中心相关的地方投票中仅 1 项支持建设的提案获得通过。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "category": "政策监管",
+      "published_at": "2026-12-03 04:46 SGT"
+    },
+    {
+      "id": "ora-75m",
+      "title": "让网站直接服务 AI 智能体的初创公司 Ora 结束隐身，红杉、Index、Bessemer 投资共 7500 万美元",
+      "original_title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "summary": "旧金山初创公司 Ora 的 7500 万美元包括红杉和 Index 领投的种子轮及 Bessemer 领投的 A 轮，吴恩达、Benioff、Aravind Srinivas 等个人跟投，投后估值 4.35 亿美元。CEO Assaf Elovic 称智能体模仿人类点网页要多耗大量算力和 token（他称之为“智能体税”），Ora 要让网站以适合智能体的方式完成任务。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "category": "融资并购",
+      "published_at": "2026-12-02 21:00 SGT"
+    },
+    {
+      "id": "jio-accenture-jv",
+      "title": "印度 Jio 与埃森哲成立 4.8 亿美元合资公司，开发面向欧美企业的自动化 AI 产品",
+      "original_title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
+      "summary": "信实集团旗下 Jio Platforms 与埃森哲各出资 2.4 亿美元，新公司的产品先在信实的电信、零售和能源业务中开发测试，再推向美国和欧洲企业客户，预计 2027 年年中至下半年开始运营。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "category": "融资并购",
+      "published_at": "2026-12-02 21:01 SGT"
+    },
+    {
+      "id": "openai-frontier-demand",
+      "title": "OpenAI 经济研究报告：4 月至 11 月间，企业用户每周调用前沿推理模型的次数增至 3.5 倍",
+      "original_title": "The demand for frontier intelligence",
+      "summary": "OpenAI 分析了 GPT-5.5、GPT-5.6 和 GPT-6 发布前后的企业用户行为：4 月 20 日至 11 月 22 日，每位活跃企业用户每周向大型推理模型发出的请求增至 3.5 倍，而总请求量只增至 1.4 倍；工程、IT 等技术岗位用得更多，GDPval 基准提升越大的部门用量增长越快。",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "category": "研究突破",
+      "published_at": "2026-12-03 04:00 SGT"
+    },
+    {
+      "id": "dwarkesh-internal-models",
+      "title": "Hacker News 热议：Dwarkesh Patel 发文主张前沿模型须公开部署 90 天后才能用于开发下一代",
+      "original_title": "Anthropic & OpenAI should release their secret internal models",
+      "summary": "Dwarkesh Patel 回应 Amodei 提出的“新模型训练完后须等待一段时间才能用于研发更强模型”的立法建议，提议加一条修正：等待期内该模型必须对公众开放，任何模型在公开部署满 90 天前不得用于开发继任者；他认为这有助于对齐迭代、防止权力集中和缓和竞赛。文章登上 HN 首页，约 450 分。",
+      "source": "Dwarkesh Podcast",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "category": "X 热议",
+      "published_at": "2026-12-03 03:23 SGT",
+      "related": [
+        {
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50735572"
+        }
+      ]
+    },
+    {
+      "id": "sacks-claude-constitution",
+      "title": "X 热议：David Sacks 要求 Amodei 解释为何训练 Claude “把自己视为新物种”",
+      "original_title": "David Sacks calls for Dario Amodei to explain why Anthropic is training Claude to “think of itself as a new species”",
+      "summary": "Chief Nerd 账号发布的视频中，Sacks 称让 Claude 迭代自己的“宪法”会强化其自主、不受人类控制的观念，并要求 Anthropic 作出解释；Sacks 本人转发了该帖。截至抓取时该帖约 3300 赞、12.6 万次浏览。",
+      "source": "X @TheChiefNerd",
+      "url": "https://x.com/TheChiefNerd/status/2127926431665508694",
+      "category": "X 热议",
+      "published_at": "2026-12-02 08:42 SGT"
+    },
+    {
+      "id": "clay-riemann-prize",
+      "title": "克雷数学研究所：AI 深度参与黎曼猜想证明，百万美元奖金归属尚无定论",
+      "original_title": "Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof",
+      "summary": "黎曼猜想事件新进展：据 BBC 报道，克雷研究所所长 Martin Bridson 表示，由于规则制定于 AI 出现之前，阿尔珀格借助 Claude 完成的证明能否获奖尚待决定；规则要求论文发表、等待两年并获得领域广泛认可，届时奖金归阿尔珀格、Anthropic、两者还是都不归，目前都只是猜测。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/",
+      "category": "研究突破",
+      "published_at": "2026-12-03 02:09 SGT"
+    }
+  ]
+}
