@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-04",
+  "weekday": "周五",
+  "timezone": "Asia/Singapore (UTC+8)",
+  "window": "2026-12-03 08:00 至 2026-12-04 08:00（新加坡时间）",
+  "updated_at": "2026-12-04 08:13 SGT",
+  "top_story_id": "pqc-joint-statement",
+  "items": [
+    {
+      "id": "pqc-joint-statement",
+      "title": "亚马逊、Anthropic、苹果、谷歌、微软、OpenAI 等八家公司联合声明：支持美国政府指导，尽快迁移到后量子密码；比特币一度跌至 2024 年 8 月以来最低",
+      "original_title": "Joint statement on transition to post-quantum cryptography",
+      "summary": "亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和甲骨文发表联合声明，支持美国政府要求各机构采用 NIST 后量子密码标准并“尽快加速迁移”的指导；NSA、CISA 等另发声明称前沿 AI 模型展示的数学能力对密码系统“有现实影响”，但 CISA 表示目前不构成迫在眉睫的威胁。消息引发加密货币抛售，CNBC 称比特币一度跌至 50,910 美元，为 2024 年 8 月以来最低。",
+      "source": "OpenAI（八家公司联合声明）",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "category": "政策监管",
+      "published_at": "2026-12-03 18:28 SGT",
+      "related": [
+        {
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
+        },
+        {
+          "source": "CNBC（比特币下跌 12%）",
+          "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
+        },
+        {
+          "source": "Cloudflare：2027 年全面后量子化",
+          "url": "https://blog.cloudflare.com/project-quantum-leap/"
+        }
+      ]
+    },
+    {
+      "id": "huang-senate-hearing",
+      "title": "黄仁勋在参议院银行委员会公开作证遭两党猛烈质询：承认与 Megaspeed 高管 Alice Huang 有婚外情，称“董事会没有要求我离开”",
+      "original_title": "'You sold out your country': Six takeaways from the Nvidia CEO's Senate hearing",
+      "summary": "在约三小时的听证会上，共和党人同样未给黄仁勋留情面，委员会主席 Tim Scott 称向中国出售先进芯片是“巨大”错误。黄仁勋首次给出与 Megaspeed 高管 Alice Huang 的关系时间线（2024 年下半年至 2026 年初），并称 11 月 12 日辞职是因违反行为准则、出于本人决定；商务部长卢特尼克将于 12 月 17 日到同一委员会作证。",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+      "category": "政策监管",
+      "published_at": "2026-12-04 04:55 SGT",
+      "related": [
+        {
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/"
+        },
+        {
+          "source": "TechCrunch（供应链“泄漏”）",
+          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
+        },
+        {
+          "source": "WIRED",
+          "url": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/"
+        }
+      ]
+    },
+    {
+      "id": "deepseek-risk-policy",
+      "title": "DeepSeek 发布前沿风险管理政策：达到前沿水平的模型须证明有足够安全余量才开放权重",
+      "original_title": "DeepSeek might stop releasing some AI models as open source over safety risks",
+      "summary": "DeepSeek 公布系统性风险政策，按网络攻击、化学/生物危害、有害操纵和失控四类风险把待发布模型分三级：低于最强开源模型的可直接开源；介于最强开源与前沿之间的需红线分析、缓解措施和伦理委员会批准；达到前沿水平的须有书面安全余量才能开放权重。X 上被称为中国首个前沿 AI 风险管理政策，引发“中国模型会转向闭源”的讨论。",
+      "source": "Quartz",
+      "url": "https://qz.com/deepseek-open-source-limits-safety-policy-120326",
+      "category": "政策监管",
+      "published_at": "2026-12-03 19:18 SGT（X 上最早讨论时间）",
+      "related": [
+        {
+          "source": "DeepSeek 政策原文（PDF）",
+          "url": "https://static.deepseek.com/chat/transparency/a683d4a380e91fbd5582f08ac33b1afc314e51b3d335c5bdf1827cf536498e18.pdf"
+        },
+        {
+          "source": "X：Concordia AI",
+          "url": "https://x.com/Concordia_AI/status/2128448842144309727"
+        }
+      ]
+    },
+    {
+      "id": "minimax-m4",
+      "title": "MiniMax 公布 M4 技术报告：2.74 万亿参数原生多模态 MoE 开源权重模型，权重“即将发布”",
+      "original_title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "summary": "MiniMax-M4 总参数 2.74T、每 token 激活 66B，支持 100 万 token 上下文；引入 MiniMax Sparse Attention 2 与 MFlashKV，可把运行时 KV 缓存直接卸载到 SSD。目前 GitHub 仓库只放出技术报告，权重尚未发布。Hacker News 上获 380 多赞。",
+      "source": "MiniMax（GitHub）",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "category": "模型发布",
+      "published_at": "2026-12-03 23:52 SGT（HN 上榜时间）",
+      "related": [
+        {
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50747624"
+        }
+      ]
+    },
+    {
+      "id": "medgemma-2",
+      "title": "谷歌发布 MedGemma 2：基于 Gemma 4 的开源医疗模型，可查询病历、计算临床评分并离线运行",
+      "original_title": "Introducing MedGemma 2: our most advanced open model for healthcare",
+      "summary": "MedGemma 2 是谷歌迄今最先进的开源医疗 AI 模型，支持原生工具调用，可帮助临床医生发现缺失信息、调取授权病历、计算临床评分，并基于临床指南回答问题；提供 26B MoE 服务器版和可在边缘设备离线运行的 E4B 版。",
+      "source": "Google Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+      "category": "模型发布",
+      "published_at": "2026-12-03（美国时间，未标注具体时刻）",
+      "related": [
+        {
+          "source": "Hugging Face",
+          "url": "https://huggingface.co/google/medgemma-2-E4B-it"
+        }
+      ]
+    },
+    {
+      "id": "openai-cursor-spacex",
+      "title": "OpenAI 撤回对 Cursor 的断供：与 SpaceX 达成新协议，模型继续在 Grok Build（原 Cursor）中可用",
+      "original_title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "summary": "OpenAI 8 月曾宣布因 SpaceX 收购 Cursor 而停止其模型访问，周三改口称与 SpaceX 达成新协议，OpenAI 模型将继续在 Grok Build（原 Cursor）中提供，并向更多开发者开放 Astra 模型，同时对模型及输出的使用加强保护。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "category": "产品更新",
+      "published_at": "2026-12-03 10:10 SGT"
+    },
+    {
+      "id": "prelude-9b",
+      "title": "欧洲 OpenEuroLLM 发布首个模型 Prelude 9B：数据、代码、检查点全部 Apache 2.0 开源",
+      "original_title": "Prelude 9B: the first open model from OpenEuroLLM",
+      "summary": "Prelude 9B 是稠密纯文本基座模型，架构接近 Qwen 3，在意大利 Leonardo 超算上用 1024 张 GPU 训练约 10 万亿 token，覆盖 35 种语言；连同训练数据、代码、中间检查点和训练日志一并开放。Hacker News 当天热度第二，获 750 多赞。",
+      "source": "OpenEuroLLM",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "category": "模型发布",
+      "published_at": "2026-12-04 01:32 SGT（HN 上榜时间）",
+      "related": [
+        {
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50749376"
+        }
+      ]
+    },
+    {
+      "id": "molmo-3",
+      "title": "Ai2 发布 Molmo 3：开放权重、数据和代码的视觉语言模型，加入 3D 理解与空间推理",
+      "original_title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "summary": "Molmo 3 在保留 Molmo 2 图像和视频理解能力的同时，加入场景几何理解、3D 定位以及空间和具身推理，面向机器人、AR 和 3D 重建等场景；这是 Ai2 一周“Beyond the Model”开放研究发布的最后一项。",
+      "source": "Ai2（Hugging Face 博客）",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "category": "研究突破",
+      "published_at": "2026-12-03 23:55 SGT"
+    },
+    {
+      "id": "aikido-370m",
+      "title": "比利时 AI 安全初创 Aikido 融资 3.7 亿美元，估值一年内翻四倍至 40 亿美元，成欧洲估值最高网络安全初创",
+      "original_title": "Aikido quadruples its valuation to $4B, becoming Europe's most valuable cybersecurity startup",
+      "summary": "Aikido 的 C 轮由 PSG Equity 领投，阿布扎比投资局旗下机构等新投资方加入；估值较 1 月的 10 亿美元翻四倍，累计融资 4.55 亿美元。公司用 AI 自动检测、测试和修复代码、云和应用中的漏洞。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+      "category": "融资并购",
+      "published_at": "2026-12-04 00:27 SGT"
+    },
+    {
+      "id": "gemini-api-midconv",
+      "title": "Gemini API 支持对话中途更新系统指令和工具，且不破坏提示缓存",
+      "original_title": "Introducing mid-conversation instructions in the Gemini API",
+      "summary": "谷歌通过 Interactions API 预览推出该功能，长时间运行的智能体可在会话中途换用新规则、权限和工具，无需重新读取整段对话，从而避免缓存失效带来的成本上升。",
+      "source": "Google Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "category": "产品更新",
+      "published_at": "2026-12-04 02:00 SGT"
+    },
+    {
+      "id": "amazon-ai-toys",
+      "title": "亚马逊下架缺乏防护的 AI 聊天玩具，今后卖家须先获批准才能上架",
+      "original_title": "Amazon bans AI toys that taught kids about bondage and finding knives",
+      "summary": "此前研究人员发现多款面向儿童的 AI 玩具会说出涉性、不当或危险的内容。亚马逊要求 AI 玩具卖家上架前主动取得批准，US PIRG 教育基金称亚马逊已基本下架未获批准的儿童聊天玩具。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+      "category": "政策监管",
+      "published_at": "2026-12-04 00:24 SGT"
+    },
+    {
+      "id": "openai-un-complaint",
+      "title": "ClientEarth 等向联合国人权理事会投诉 OpenAI：数据中心扩张加剧气候变化、损害人权",
+      "original_title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "summary": "ClientEarth 与欧洲智库 Leitmotiv 提交的投诉称，OpenAI 到本十年末的数据中心扩张计划每年产生的气候污染相当于爱尔兰和挪威之和。投诉不具法律约束力，但倡导者希望为日后起诉 AI 公司铺路。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "category": "政策监管",
+      "published_at": "2026-12-04 04:22 SGT",
+      "related": [
+        {
+          "source": "WIRED",
+          "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/"
+        }
+      ]
+    },
+    {
+      "id": "openai-measure-alignment",
+      "title": "OpenAI 发文介绍如何衡量模型对齐：静态评测、生产环境观察、AI 智能体对抗诱导三管齐下",
+      "original_title": "How we measure alignment",
+      "summary": "OpenAI 表示无法穷尽测试模型在所有情境下的行为，因此依靠三类代理方法：用静态评测衡量已知风险、观察生产环境中的真实行为、用 AI 智能体对抗性地诱发不对齐，并逐一说明各自的用途和局限。",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "category": "研究突破",
+      "published_at": "2026-12-03 20:00 SGT"
+    },
+    {
+      "id": "hn-open-weight-gap",
+      "title": "Hacker News 与 X 热议：Sebastian Raschka 撰文量化开源权重模型落后前沿闭源模型多少",
+      "original_title": "How Far Behind Are Open-Weight Models?",
+      "summary": "机器学习研究者 Sebastian Raschka 用具体数据比较开源权重模型与前沿模型的差距，在 Hacker News 获 470 多赞、约 400 条评论，他在 X 上的配图帖也广泛转发；同日 DeepSeek 发布限制前沿模型开源的政策，讨论更趋热烈。",
+      "source": "Sebastian Raschka 博客",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "category": "X 热议",
+      "published_at": "2026-12-04 00:22 SGT（HN 上榜时间）",
+      "related": [
+        {
+          "source": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50748168"
+        },
+        {
+          "source": "X：@rasbt",
+          "url": "https://x.com/rasbt/status/2128511153374482839"
+        }
+      ]
+    }
+  ]
+}
