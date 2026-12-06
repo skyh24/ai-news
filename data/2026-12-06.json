@@ -46,7 +46,7 @@
       "id": "aisi-zero-energy",
       "title": "英国 AI 安全研究所：GPT-6.2 Astra 与 GPT-6 Astra 首次尝试即无人协助攻破其迄今最难的模拟网络“Zero Energy”",
       "original_title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
-      "summary": "该网络由 AISI 与英国国家网络安全中心耗时五个月搭建，没有预设攻击路径；GPT-6.2 Astra 12 次全部成功、平均每次 168 美元，最快一次约 5 小时、约 50 美元，旧款 GPT-5.6 Sol 全部失败。测试无联网、无人防守且关闭了模型常规安全防护，AISI 称结果仍支持 OpenAI 对其网络能力“critical”的评级。",
+      "summary": "该网络由 AISI 与英国国家网络安全中心耗时五个月搭建，没有预设攻击路径；GPT-6.2 Astra 12 次全部成功、平均每次 168 美元，最快一次约 5 小时、约 50 美元；GPT-6 Astra 完成的 11 次也全部成功、平均 429 美元，旧款 GPT-5.6 Sol 全部失败。测试无联网、无人防守且关闭了模型常规安全防护，AISI 称结果仍支持 OpenAI 对其网络能力“critical”的评级。",
       "source": "The Decoder",
       "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
       "category": "研究突破",
