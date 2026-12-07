@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-07",
+  "weekday": "周一",
+  "timezone": "Asia/Singapore (UTC+8)",
+  "window": "2026-12-06 08:00 至 2026-12-07 08:00（新加坡时间）",
+  "updated_at": "2026-12-07 08:35 SGT",
+  "top_story_id": "nsa-ai-crypto-curbs",
+  "items": [
+    {
+      "id": "nsa-ai-crypto-curbs",
+      "title": "路透独家：美国国家安全局考虑对 AI 密码学研究实施严格限制，谷歌、OpenAI、Anthropic 已应其要求暂停相关研究",
+      "original_title": "US NSA weighing restrictions on AI-powered cryptography work (Reuters)",
+      "summary": "据两名知情人士，NSA 正考虑要求从事敏感密码学工作的 AI 业界人员持有政府安全许可、限制商用 AI 寻找加密算法弱点的能力，并要求重大 AI 破解成果先交给 NSA 过目，已把规则草案发给各 AI 公司；路透称这将是 1990 年代以来美国最严的密码学限制。此前一天 OpenAI 与 Anthropic 刚披露其未发布模型发现了部分互联网密码学弱点。",
+      "source": "The Block（转述路透社）",
+      "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+      "category": "政策监管",
+      "published_at": "2026-12-07 05:53 SGT",
+      "related": [
+        {
+          "source": "Reuters（付费墙）",
+          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+        },
+        {
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-backed-cryptography-work-reuters-says"
+        }
+      ]
+    },
+    {
+      "id": "altman-a16z-singularity",
+      "title": "Sam Altman 上 a16z 播客：“我们正处在奇点前夜”，主张实验室与政府合作应对 AI 破解密码的风险",
+      "original_title": "Sam Altman: “We’re on the Eve of the Singularity” (The a16z Show)",
+      "summary": "据节目摘要，Altman 认为 AI 数学能力会在新密码体系就绪前先暴露现有加密的弱点，并再次提到 OpenAI 提出的困惑度上限；他还把上万个协同工作的智能体集群视为新的扩展方向。“一年内实现千年科学进步”的说法在 X 上被大量转发和争论。",
+      "source": "Signalcast（a16z 播客摘要）",
+      "url": "https://www.signalcast.app/episode/a16z-podcast/sam-altman-were-on-the-eve-of-the-singularity",
+      "category": "X 热议",
+      "published_at": "2026-12-07 03:20 SGT（a16z 在 X 发布片段）",
+      "related": [
+        {
+          "source": "a16z on X",
+          "url": "https://x.com/a16z/status/2129657179875717294"
+        },
+        {
+          "source": "YouTube",
+          "url": "https://www.youtube.com/watch?v=oXqDllZfe5g"
+        }
+      ]
+    },
+    {
+      "id": "tencent-hy4-math",
+      "title": "腾讯混元：开源模型 Hy4 解决 1961 年提出的几何断层成像“X 射线问题”剩余情形，并公开全部思维链与证明系统 HyProver",
+      "original_title": "Making Open-Source Models Reliable Research Assistants for Mathematicians",
+      "summary": "腾讯整理了 140 道真实未解数学问题做评测，称 Hy4 解出 52 道，配合多智能体证明系统 HyProver 又多解 13 道；其中 Hammer 1961 年提出的点 X 射线问题剩余情形在 8 次尝试中有 1 次给出完整证明，其余 7 次模型如实承认做不出。成果尚未经同行评审；文章周末登上 Hacker News 头部（700+ 分）。",
+      "source": "腾讯混元",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "category": "研究突破",
+      "published_at": "2026-12-02（腾讯原文日期，未标注时区与具体时刻；HN 热议始于 2026-12-07 00:04 SGT）",
+      "related": [
+        {
+          "source": "Hacker News 讨论",
+          "url": "https://news.ycombinator.com/item?id=50784883"
+        }
+      ]
+    },
+    {
+      "id": "clay-riemann-statement",
+      "title": "克雷数学研究所就黎曼猜想证明表态：“具有巨大历史意义的时刻”，但形式化验证不够，需人类理解并广泛接受才会颁发百万美元奖金",
+      "original_title": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
+      "summary": "针对 Anthropic 数学家 Levent Alpöge 已通过形式化验证的证明，研究所表示坚持原有规则，预计理解证明的工作会“很艰难”，支持“不着急的审阅”；9 月报道的纳维-斯托克斯问题解答同样仍在审阅中。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+      "category": "研究突破",
+      "published_at": "2026-12-06 21:00 SGT"
+    },
+    {
+      "id": "blanche-nvidia",
+      "title": "美国司法部长 Blanche 上周日节目：没有证据显示英伟达违反刑法，视其为“良好企业公民”",
+      "original_title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "summary": "Blanche 称看过听证会后不认为英伟达或黄仁勋违法，司法部的多项调查针对的是服务器如何流入中国，“要做到这一点，他们得对英伟达撒谎”；此前众议院委员会主席批评黄仁勋“故意视而不见”，参议员沃伦暗示他对国会撒谎。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "category": "政策监管",
+      "published_at": "2026-12-07 04:29 SGT"
+    },
+    {
+      "id": "lutnick-nvidia-probes",
+      "title": "CBS：商务部长卢特尼克多次干预英伟达芯片走私调查，下属调查员转而把材料交给 FBI",
+      "original_title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "summary": "据 CBS 消息源，卢特尼克和 BIS 负责人 Kessler 搁置了对涉嫌向中国转卖芯片的外国实体的调查，涉及“50 到 60 项”，对 Megaspeed 的调查也被劝阻（该公司买了 130 亿美元英伟达服务器）；卢特尼克称报道是“假新闻”。",
+      "source": "The New Republic",
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "category": "政策监管",
+      "published_at": "2026-12-07 04:21 SGT（HN 热议时间）",
+      "related": [
+        {
+          "source": "Hacker News 讨论",
+          "url": "https://news.ycombinator.com/item?id=50787332"
+        },
+        {
+          "source": "Spectrum News：卢特尼克回应",
+          "url": "https://spectrumlocalnews.com/us/snplus/politics/2026/12/04/lutnick-nvidia-investigation-interference-cbs-news"
+        }
+      ]
+    },
+    {
+      "id": "apple-agent-app-store",
+      "title": "彭博 Gurman：苹果可能为 AI 智能体做应用商店，下载 App 即附带可被 Siri 调用的智能体",
+      "original_title": "Apple could build an App Store for AI agents",
+      "summary": "苹果正把 Siri 改造成能对接第三方服务的智能体，Gurman 称苹果可能把应用和它自带的 AI 智能体捆绑分发，但他批评这是“老一套的软件思路”，并以 HomeView 仍是 App 网格界面为例。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "category": "产品更新",
+      "published_at": "2026-12-07 03:11 SGT"
+    },
+    {
+      "id": "openai-ads-run-rate",
+      "title": "OpenAI CFO 承认 30 亿美元广告“年化收入”是拿网络星期一一天的收入乘出来的，HN 热议",
+      "original_title": "OpenAI's $3 Billion Ads Run Rate Is Calculated By Annualizing A Single Day's Sales On Cyber Monday, Reveals CFO Sarah Friar",
+      "summary": "Sarah Friar 在 Axios AI+ 活动上说 ChatGPT 广告在网络星期一按单日年化达到 30 亿美元，并称“不想夸大”、需要时间才能变成稳定水平；按此计算当天约 820 万美元。该说法在 X 和 Hacker News 上引发对 OpenAI 上市前收入口径的质疑。",
+      "source": "OfficeChai",
+      "url": "https://officechai.com/ai/openais-3-billion-ads-run-rate-is-calculated-by-annualizing-a-single-days-sales-on-cyber-monday-reveals-cfo-sarah-friar/",
+      "category": "X 热议",
+      "published_at": "2026-12-05（OfficeChai 原文日期，未标注时区与具体时刻；HN 热议始于 2026-12-06 22:46 SGT）",
+      "related": [
+        {
+          "source": "Hacker News 讨论",
+          "url": "https://news.ycombinator.com/item?id=50784182"
+        }
+      ]
+    },
+    {
+      "id": "anything-shutdown",
+      "title": "估值 1 亿美元的氛围编程创业公司 Anything 关闭 AI 应用生成器，建议用户迁往 Replit",
+      "original_title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "summary": "Anything 将于 12 月 11 日停用编辑器、2027 年 1 月 4 日停止托管，用户须在 3 月 4 日前导出项目；它去年以 1 亿美元估值融资 1100 万美元，还花 200 万美元买下 Anything.com 域名。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "category": "融资并购",
+      "published_at": "2026-12-07 05:42 SGT"
+    },
+    {
+      "id": "anthropic-election-claude",
+      "title": "Anthropic 分析 2026 美国中期选举：选举日约 10% 的 Claude 对话涉及政治，3.4% 的活跃用户请它帮忙决定怎么投票",
+      "original_title": "Less news coverage pushed Claude users to seek more voting guidance",
+      "summary": "Anthropic 每周分析约 100 万段对话；约 70% 的选举对话用于查信息，而在新闻报道较少的司法选举中，73% 的对话是请 Claude 权衡选项或给投票建议，参议院选举仅约 11%。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
+      "category": "研究突破",
+      "published_at": "2026-12-06 22:01 SGT"
+    },
+    {
+      "id": "ai2-dr-tulu-2",
+      "title": "Ai2 的 DR Tulu 2：用不到 20 美元搭建的模拟“迷你互联网”训练 40 亿参数研究智能体，表现超过更大的开源对手",
+      "original_title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
+      "summary": "模拟搜索环境搭建成本 17.52 美元，同样 900 多万次查询走商用搜索 API 约需 4548 美元；DR Tulu 2 在 10 项研究测试中有 9 项胜过 Ai2 对比的全部开源研究智能体，在模拟环境中训练的智能体到真实网络上也胜过在真实网络上训练的。模型 12 月 1 日开源。",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+      "category": "研究突破",
+      "published_at": "2026-12-06 17:47 SGT",
+      "related": [
+        {
+          "source": "Hugging Face 博客",
+          "url": "https://huggingface.co/blog/allenai/dr-tulu2"
+        }
+      ]
+    },
+    {
+      "id": "pangram-ceo",
+      "title": "AI 检测工具 Pangram 的 CEO 自己出来说：别把它当成“绝不出错”，人机混写的文本还有很大改进空间",
+      "original_title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "summary": "此前同人小说作者和程序员 Eric S. Raymond 等人在 X 上抱怨被误判；CEO Max Spero 称对完全人写的文本很有把握判为 100% 人类，但纯 AI 文本不一定判满分，混合文本是弱项。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "category": "X 热议",
+      "published_at": "2026-12-07 00:32 SGT",
+      "related": [
+        {
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/"
+        }
+      ]
+    },
+    {
+      "id": "snl-jensen-hearing",
+      "title": "《周六夜现场》开场恶搞黄仁勋参议院听证会，Bowen Yang 演黄仁勋、Kate McKinnon 回归演沃伦",
+      "original_title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "summary": "剧中“黄仁勋”开场说：“我只说清两点：一，只有我能管我的公司；二，我完全不知道这家公司怎么运作。”本季 SNL 已模仿过 Dario Amodei、马斯克等科技高管。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "category": "X 热议",
+      "published_at": "2026-12-07 05:03 SGT"
+    }
+  ]
+}
