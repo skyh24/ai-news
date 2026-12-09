@@ -25,8 +25,12 @@
           "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
         },
         {
-          "source": "反对意见：Un cri de Cœur chiffré（Hacker News 热帖）",
+          "source": "反对意见：Un cri de Cœur chiffré（原文）",
           "url": "https://web.eecs.umich.edu/~paulgrub/essay.html"
+        },
+        {
+          "source": "Hacker News 讨论（反对意见文章）",
+          "url": "https://news.ycombinator.com/item?id=50813672"
         }
       ]
     },
