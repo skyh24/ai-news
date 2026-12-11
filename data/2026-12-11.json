@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-11",
+  "weekday": "周五",
+  "timezone": "Asia/Singapore (UTC+8)",
+  "window": "2026-12-10 08:00 至 2026-12-11 08:00（新加坡时间）",
+  "updated_at": "2026-12-11 08:30 SGT",
+  "top_story_id": "nvidia-huang-house-intel",
+  "items": [
+    {
+      "id": "nvidia-huang-house-intel",
+      "title": "黄仁勋闭门出席众议院情报委员会听证：英伟达将“保留所有权”防芯片走私，新 Vera Rubin 芯片限制供应；议员会后愤怒表态",
+      "original_title": "Jensen Huang says Nvidia will 'retain ownership' of AI cloud systems to combat chip smuggling",
+      "summary": "黄仁勋在准备好的发言中称，英伟达今后对区域云服务商提供的系统将保留所有权并做实地设备检查，以掌握“每套系统在哪、谁在用”，并称此前 Megaspeed 走私问题本可避免。近四小时的闭门作证后，共和党议员 Pat Fallon 称“说不清是犯罪还是疏忽”，暗示可能有立案依据。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "category": "政策监管",
+      "published_at": "2026-12-11 05:28 SGT",
+      "related": [
+        {
+          "source": "WIRED：闭门证词激怒情报委员会议员",
+          "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/"
+        },
+        {
+          "source": "TechCrunch：黄仁勋的防芯片转运计划",
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+        }
+      ]
+    },
+    {
+      "id": "deepseek-ipo-250b",
+      "title": "路透独家：DeepSeek 拟以约 2500 亿美元估值在上海 IPO，最早 2 月初递交材料",
+      "original_title": "Exclusive-DeepSeek weighs $250 billion IPO valuation, filing by early February, sources say",
+      "summary": "知情人士称，DeepSeek 寻求约 2500 亿美元的 IPO 估值，较 10 月融资后的逾 6000 亿元人民币（约 900 亿美元）估值高出近两倍；6 月首轮外部融资时估值为 3510 亿元人民币。该消息在 Hacker News 上也冲上热榜。",
+      "source": "Reuters（经 Investing.com 转载）",
+      "url": "https://www.investing.com/news/stock-market-news/exclusivedeepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-5078482",
+      "category": "融资并购",
+      "published_at": "2026-12-10（路透当日报道，转载页未注明时区）；2026-12-11 03:11 SGT 登上 Hacker News 热榜",
+      "related": [
+        {
+          "source": "Hacker News 讨论",
+          "url": "https://news.ycombinator.com/item?id=50842707"
+        }
+      ]
+    },
+    {
+      "id": "claude-duet-ga",
+      "title": "Anthropic 主动式工作智能体 Claude Duet 结束研究预览，Pro/Max/Ultra/Team 用户免排队可用",
+      "original_title": "Claude Duet is out of research preview",
+      "summary": "Claude Duet 会主动查看已连接的邮箱、日历等工具并接手任务，现已在 iOS、Android、Mac 和网页端向付费订阅用户开放（欧洲经济区、英国和瑞士暂不支持）；Team 方案 12 月 17 日默认开启。Anthropic 称新版完成更多工作、更少打扰，发邮件、购物等重要操作前会先确认。",
+      "source": "Claude 官方更新日志",
+      "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+      "category": "产品更新",
+      "published_at": "2026-12-10（美国时间）"
+    },
+    {
+      "id": "alphafold-kinome",
+      "title": "Google DeepMind 发布 AlphaFold Kinome：预测激酶如何“开关”蛋白质，公开逾 1.5 亿条信号预测",
+      "original_title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "summary": "基于 AlphaFold 3 的新模型预测细胞内激酶在哪些位点给目标蛋白加磷酸标记，帮助理解癌症等疾病机制。DeepMind 与 EMBL-EBI 在 AlphaFold 数据库中发布覆盖人类和五种模式生物的 1.5 亿多条预测，并推出配套的 Antigravity 科学技能。",
+      "source": "Google DeepMind",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "category": "研究突破",
+      "published_at": "2026-12-10 21:59 SGT",
+      "related": [
+        {
+          "source": "Hacker News 讨论",
+          "url": "https://news.ycombinator.com/item?id=50838361"
+        }
+      ]
+    },
+    {
+      "id": "openai-cryoem-bench",
+      "title": "OpenAI 推出 CryoAnalysisBench：GPT-6.2 Astra 可自主完成冷冻电镜结构重建，数小时达到专家水平",
+      "original_title": "Reconstructing molecular structures with AI",
+      "summary": "OpenAI 与 Ligo Biosciences 构建了含 100 个任务的冷冻电镜分析基准。GPT-6.2 Astra 自己写代码处理原始显微影像，把 20S 蛋白酶体重建到与专家相同的 2.2 Å 分辨率，部分数据集几小时完成，而人工通常需要数周。",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "category": "研究突破",
+      "published_at": "2026-12-10 16:00 SGT"
+    },
+    {
+      "id": "gemini-transcribe-1",
+      "title": "Google 发布语音转文字模型 Gemini Transcribe 1 和 Transcribe Live 1，支持 88 种语言实时转写",
+      "original_title": "Accurate, robust transcription for real-world audio",
+      "summary": "Transcribe Live 1 面向实时语音智能体和嘈杂电话，覆盖 88 种语言；Transcribe 1 处理最长 8 小时的录音，带时间戳和多说话人区分。两者已在 Google AI Studio 开放，并将进入 Gemini 应用和 YouTube。",
+      "source": "Google 官方博客",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "category": "模型发布",
+      "published_at": "2026-12-10（美国时间）；2026-12-11 01:17 SGT 登上 Hacker News 热榜",
+      "related": [
+        {
+          "source": "Hacker News 讨论",
+          "url": "https://news.ycombinator.com/item?id=50841026"
+        },
+        {
+          "source": "The Verge",
+          "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+        }
+      ]
+    },
+    {
+      "id": "trace-act-open-weights",
+      "title": "美众议员提出 TRACE 法案：要求 Hugging Face、GitHub 登记上传/下载中国等对手国开发的强力 AI 模型的用户，开源社区热议",
+      "original_title": "Gottheimer, Moolenaar Introduce Bipartisan Legislation to Stop Cybercriminals from Using Open Source AI Hacking Tools",
+      "summary": "众议员 Gottheimer 和 Moolenaar 提出的两党法案，要求开源平台对上传或下载由外国对手开发的强力 AI 模型、智能体和黑客工具的用户进行登记。Hacker News 上，它与 12 月初公布的 SAFE AI 法案讨论稿被放在一起讨论，被视为针对开放权重模型的两项立法动向。",
+      "source": "众议员 Josh Gottheimer 办公室",
+      "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools",
+      "category": "政策监管",
+      "published_at": "2026-12-09（美国时间）；2026-12-11 02:59 SGT 登上 Hacker News 热榜",
+      "related": [
+        {
+          "source": "Hacker News 讨论",
+          "url": "https://news.ycombinator.com/item?id=50842509"
+        },
+        {
+          "source": "SAFE AI 法案讨论稿（Hacker News）",
+          "url": "https://news.ycombinator.com/item?id=50833479"
+        }
+      ]
+    },
+    {
+      "id": "google-engineer-resigns",
+      "title": "Google 14 年老员工公开辞职，抗议公司违背不做自主武器 AI 的承诺及前沿实验室的“鲁莽速度”",
+      "original_title": "Google engineer resigns over 'reckless pace of AI development'",
+      "summary": "工程师 Jeff Klingner 在公开辞职信中称 Google 违背了不为自主武器开发 AI 的承诺，并担忧 AI 改进 AI 带来的失控、工程化大流行病等风险。他是今年因安全担忧离开 AI 实验室的又一人，并表示与此前离职的 Anthropic 研究员 Jacob Coxon 等人站在一起。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "category": "X 热议",
+      "published_at": "2026-12-11 05:14 SGT"
+    },
+    {
+      "id": "nscale-monarch-pause",
+      "title": "Nscale 为 Anthropic 建设的 8 吉瓦西弗吉尼亚数据中心暂停，融资受阻、英伟达收紧“兜底”",
+      "original_title": "Nscale's Anthropic data center on hold as Nvidia's austerity bites",
+      "summary": "Nscale 宣布 Monarch 园区开始“有序减速”，施工将暂停以解决项目融资，预计停工延续到 2027 年，希望一季度完成新融资。TechCrunch 指出，此前常为数据中心交易兜底的英伟达正在重新考虑其融资策略。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "category": "融资并购",
+      "published_at": "2026-12-10 22:58 SGT"
+    },
+    {
+      "id": "qwen-svg",
+      "title": "阿里通义开源 Qwen-SVG：用同一种代码表示生成图像、视频、文字和音频，登上 Hacker News 热榜",
+      "original_title": "Qwen-SVG generates vision, language, and audio using a shared representation written entirely in code",
+      "summary": "Qwen 团队提出把视觉、语言和音频统一写成可读的代码（如用 SVG 的 path 画图），以解决跨模态语义对齐问题，并发布了技术报告和代码仓库。",
+      "source": "GitHub（QwenLM/Qwen-SVG）",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "category": "模型发布",
+      "published_at": "2026-12-10 20:50 SGT 登上 Hacker News 热榜（624 分）",
+      "related": [
+        {
+          "source": "Hacker News 讨论",
+          "url": "https://news.ycombinator.com/item?id=50837516"
+        },
+        {
+          "source": "Qwen 官方博客",
+          "url": "https://qwen.ai/blog?id=qwen-svg"
+        }
+      ]
+    },
+    {
+      "id": "bfl-mimic",
+      "title": "图像模型公司 Black Forest Labs 以九位数金额收购瑞士机器人公司 Mimic，进军工业机器人",
+      "original_title": "An AI Startup Is Enlisting Robots to Break China's Grip on Manufacturing",
+      "summary": "德国 Black Forest Labs 宣布收购 Mimic，团队改名 Black Forest Labs Robotics，将把自家模型接入 Mimic 用于装配、包装、接线的机械臂，并向第三方机器人公司授权模型，口号是帮助西方重振制造业。",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+      "category": "融资并购",
+      "published_at": "2026-12-10 16:00 SGT"
+    },
+    {
+      "id": "conduct-series-b",
+      "title": "前 Palantir 高管创办的 Conduct 获 1 亿美元融资，估值 13.5 亿美元，帮大企业弄清老旧软件该改哪里",
+      "original_title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "summary": "本轮由 Iconiq 领投，Index Ventures 和 Creandum 跟投，估值是不到半年前 A 轮（3 亿美元）的 4.5 倍。CEO Jan Philipp Haas 称写代码只占企业改软件工作的 10%–20%，Conduct 用 AI 理解并规划改动。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "category": "融资并购",
+      "published_at": "2026-12-10 21:00 SGT"
+    },
+    {
+      "id": "gemini-chrome-skills",
+      "title": "Chrome 里的 Gemini 可自动套用已保存的“技能”，还能通过对话创建技能、附参考文件",
+      "original_title": "Gemini in Chrome can now automatically apply saved AI skills",
+      "summary": "技能是一组可复用的指令。现在 Gemini 能判断网页和任务是否相关并自动调用，例如用你的写作样本起草邮件、按家人饮食禁忌检查菜谱，更像实时助手而不只是聊天机器人。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "category": "产品更新",
+      "published_at": "2026-12-11 02:49 SGT"
+    },
+    {
+      "id": "anthropic-490k-survey",
+      "title": "Anthropic 发布 49 万人 AI 访谈结果：全球首要诉求是更安全的 AI，低收入地区更想要可用性",
+      "original_title": "Your thoughts on AI",
+      "summary": "Anthropic 于 10 月访谈了 490,074 人。北美、欧洲、东亚最多人要求 AI 更安全，非洲和拉美则最想要更好的可及性；谈到自身经济变化的人中 76% 说 AI 改善了处境，但谈到身边人时看法明显偏负面。",
+      "source": "Anthropic Institute",
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+      "category": "研究突破",
+      "published_at": "2026-12-11 01:04 SGT 登上 Hacker News",
+      "related": [
+        {
+          "source": "Hacker News 讨论",
+          "url": "https://news.ycombinator.com/item?id=50840859"
+        }
+      ]
+    }
+  ]
+}
