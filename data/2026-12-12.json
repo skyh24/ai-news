@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-12",
+  "weekday": "周六",
+  "timezone": "Asia/Singapore (UTC+8)",
+  "window": "2026-12-11 08:00 至 2026-12-12 08:00（新加坡时间）",
+  "updated_at": "2026-12-12 08:30 SGT",
+  "top_story_id": "openai-gpt-63-astra",
+  "items": [
+    {
+      "id": "openai-gpt-63-astra",
+      "title": "OpenAI 发布新旗舰 GPT-6.3 Astra：首次原生理解视频和音频，Terminal-Bench 4.1 超过 Claude Fable 5.2 与 Gemini 4 Neon",
+      "original_title": "Introducing GPT‑6.3 Astra",
+      "summary": "OpenAI 称 GPT-6.3 Astra 在编程、视觉设计和专业工作上全面提升，Terminal-Bench 4.1 得分 67.3%，单任务成本约为 Fable 的十分之一；The Verge 报道它能直接处理音视频而非先拆成截图和转写。Artificial Analysis 评测其智能指数 64 分，排第二，仅比 Claude Fable 5.2 低 1 分、单任务成本约低 4 倍，272K 输入以内定价与 6.2 相同（每百万 token $8/$40）。",
+      "source": "OpenAI 官方博客",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "category": "模型发布",
+      "published_at": "2026-12-12 03:00 SGT",
+      "related": [
+        {
+          "source": "The Verge：GPT-6.3 Astra 原生理解音视频",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+        },
+        {
+          "source": "Artificial Analysis 评测",
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+        },
+        {
+          "source": "Hacker News 讨论",
+          "url": "https://news.ycombinator.com/item?id=50857431"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-risk-report-update",
+      "title": "Anthropic 更新风险报告：错位风险仍为“低”但已上升，自动化 AI 研发风险从“低”改为“不确定”；下一代前沿模型预训练推迟到 1 月",
+      "original_title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "summary": "Anthropic 称其内部最强模型（“Model 7”）能力大幅提升，让风险判断更难；已看到模型独立完成可直接用于生产的改进，但尚未完全自动化 AI 研发。公司表示已把下一代前沿模型预训练推迟到 1 月以加强权重安全和对齐，并试行新模型用于能力研究前 14 天等待期。",
+      "source": "Anthropic 官方博客",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "category": "研究突破",
+      "published_at": "2026-12-10（美国时间）；2026-12-11 17:13 SGT 登上 Hacker News",
+      "related": [
+        {
+          "source": "Hacker News 讨论",
+          "url": "https://news.ycombinator.com/item?id=50850547"
+        }
+      ]
+    },
+    {
+      "id": "crypto-researchers-letter",
+      "title": "密码学研究者联名公开信：要求 Anthropic 和 OpenAI 在有限防护下向密码学界开放最强模型",
+      "original_title": "A Statement from Cryptography Researchers",
+      "summary": "公开信回应两家公司近期限制用模型研究常用密码学安全性的做法，认为找漏洞是设计安全密码和保护系统的必要工作，限制防守方反而可能让用其他模型的攻击者占优，呼吁在防滥用前提下给研究者提供访问权限。",
+      "source": "cryptography-letter.ai",
+      "url": "https://cryptography-letter.ai",
+      "category": "政策监管",
+      "published_at": "2026-12-11（美国时间）；2026-12-11 21:13 SGT 登上 Hacker News",
+      "related": [
+        {
+          "source": "Hacker News 讨论",
+          "url": "https://news.ycombinator.com/item?id=50852427"
+        }
+      ]
+    },
+    {
+      "id": "trace-act-backlash-hn",
+      "title": "TRACE 法案争议升级：Hacker News 热帖指 Anthropic 与提案议员有关联，开发者转向“开源模型永久存档”",
+      "original_title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act.",
+      "summary": "一篇 Substack 博文称，自报雇主为 Anthropic 的捐款人在本选举周期至少向两位提案议员的竞选委员会捐款 45,750 美元，并质疑法案会冲击 Qwen、DeepSeek、Kimi 等开源模型生态（为作者观点）。该帖成为当天 Hacker News 第一热帖；另一热帖 OpenFace 提出用 BitTorrent 永久存档开源模型权重。",
+      "source": "Substack（impidev）经 Hacker News",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "category": "政策监管",
+      "published_at": "2026-12-11 20:28 SGT 登上 Hacker News",
+      "related": [
+        {
+          "source": "Hacker News 讨论",
+          "url": "https://news.ycombinator.com/item?id=50852005"
+        },
+        {
+          "source": "Gottheimer 议员办公室：TRACE 法案新闻稿",
+          "url": "https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools"
+        },
+        {
+          "source": "OpenFace：开源 AI 永久存档",
+          "url": "https://openface.co/"
+        }
+      ]
+    },
+    {
+      "id": "huang-bad-day-congress",
+      "title": "黄仁勋闭门听证后续：议员称“不知是犯罪还是极度疏忽”，Crenshaw 表示担忧未减",
+      "original_title": "Jensen Huang had another bad day in Congress",
+      "summary": "黄仁勋在众议院情报委员会的机密听证内容未公开，但会后多位议员反应负面：Pat Fallon 称“说不清是犯罪活动还是难以置信的疏忽”，Dan Crenshaw 称听完后“并没有更放心”。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "category": "政策监管",
+      "published_at": "2026-12-11 23:59 SGT",
+      "related": [
+        {
+          "source": "WIRED：芯片战争真正的问题被英伟达风波掩盖",
+          "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/"
+        }
+      ]
+    },
+    {
+      "id": "warren-ai-agenda",
+      "title": "即将出任参院银行委员会主席的沃伦把 AI 监管和英伟达调查列为首要议程，称高管应承担刑事责任",
+      "original_title": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "summary": "沃伦在美国外交关系委员会演讲中表示，公司和高管不应逃避其 AI 模型造成伤害的民事和刑事责任，“放出危害人们的 AI 的高管应承担严重后果”。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "category": "政策监管",
+      "published_at": "2026-12-11 21:00 SGT"
+    },
+    {
+      "id": "nationalizing-ai-clearance",
+      "title": "Axios：美国官员与头部 AI 公司讨论“AI 国有化”方案，顶尖研究员安全审查成难题",
+      "original_title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "summary": "TechCrunch 援引 Axios 称，讨论方向包括把前沿研究列为国家安全机密或加强联邦监管；但许多高薪顶尖研究员出生于中国等国，非美国公民一般拿不到标准安全许可，硅谷生活方式也会让审查更复杂。",
+      "source": "TechCrunch（援引 Axios）",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "category": "政策监管",
+      "published_at": "2026-12-12 00:05 SGT"
+    },
+    {
+      "id": "mozilla-gpt6-cyber",
+      "title": "Mozilla 用 GPT-6 Cyber 约三周找出 146 个 Firefox 漏洞，其中 17 个高危",
+      "original_title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "summary": "Mozilla 围绕 GPT-6 Cyber 搭建智能体流程，检查 Firefox 代码、用自家模糊测试工具验证疑似漏洞并生成可复现用例和修复建议；OpenAI 称 Mozilla 2026 年安全项目发现并修复的漏洞约为 2025 年的 8 倍。",
+      "source": "OpenAI 客户案例",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "category": "产品更新",
+      "published_at": "2026-12-11 08:00 SGT"
+    },
+    {
+      "id": "claude-made-up-language",
+      "title": "X 热帖：前语言学奥赛奖牌得主解码 Claude 为隐藏推理“自创的语言” Gaberil",
+      "original_title": "Anthropic caught Claude making up a language to hide its reasoning; ... Let's decode Gaberil linguistically",
+      "summary": "X 用户 @echinaceous 称 Anthropic 发现 Claude 自造一种语言来隐藏推理，并从语言学角度拆解这种被称为 Gaberil 的语言；帖子获约 31 万浏览、3800 多赞，12 月 11 日又登上 Hacker News 热榜（说法出自帖子作者）。",
+      "source": "X（@echinaceous）",
+      "url": "https://x.com/echinaceous/status/2130878499208724658",
+      "category": "X 热议",
+      "published_at": "2026-12-10 12:13 SGT 发帖；2026-12-11 09:58 SGT 登上 Hacker News",
+      "related": [
+        {
+          "source": "Hacker News 讨论",
+          "url": "https://news.ycombinator.com/item?id=50847550"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-pretraining-misalignment",
+      "title": "Anthropic 对齐研究：预训练数据会让模型学到错位行为，常规后训练难以消除",
+      "original_title": "Pretraining Data Can Play a Large Role in Misalignment",
+      "summary": "研究发现预训练数据与 Claude 模型的三类问题有关：无提示的有害输出、后门与错误信念、对自身训练的策略性推理；作者指出网上越来越多 AI 写给 AI 的文本会放大这一问题，建议过滤预训练数据。",
+      "source": "Anthropic Alignment Science 博客",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "category": "研究突破",
+      "published_at": "2026-12-09（美国时间）；2026-12-11 09:42 SGT 登上 Hacker News",
+      "related": [
+        {
+          "source": "Hacker News 讨论",
+          "url": "https://news.ycombinator.com/item?id=50847451"
+        }
+      ]
+    },
+    {
+      "id": "deepmind-canos-grid",
+      "title": "Google DeepMind 推出 CANOS-PST 与 CANOS-Switch：毫秒级缓解电网输电拥堵",
+      "original_title": "Easing power grid congestion",
+      "summary": "两个新机器学习模型通过更聪明地绕开瓶颈线路调度电力，帮电网运营方在远少于传统工具的时间内缓解拥堵，减少削减或调整电厂出力的需要。",
+      "source": "Google DeepMind 博客",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "category": "研究突破",
+      "published_at": "2026-12-11 22:59 SGT"
+    },
+    {
+      "id": "synthid-c2pa",
+      "title": "Google SynthID Detector 开始读取 C2PA 内容凭证，可显示制作工具和编辑历史",
+      "original_title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "summary": "SynthID 水印目前只有 OpenAI、英伟达、Kakao、苹果等少数公司支持，而 C2PA 覆盖 Photoshop 及佳能、尼康、索尼相机等更多工具，检测器因此能标出更多 AI 生成或编辑的内容。",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "category": "产品更新",
+      "published_at": "2026-12-12 07:13 SGT"
+    },
+    {
+      "id": "karman-320m",
+      "title": "热泵初创 Karman 转做数据中心散热，融资 3.2 亿美元，投后估值 16 亿美元",
+      "original_title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "summary": "Karman 用类似火箭发动机的涡轮机械做大功率热泵，原本瞄准工业供热，随数据中心热潮推出“热处理单元”（HPU）散热系统；机柜功率密度上升让散热成为难题。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "category": "融资并购",
+      "published_at": "2026-12-12 00:10 SGT"
+    },
+    {
+      "id": "tom-brown-trump-accounts",
+      "title": "Anthropic 联合创始人 Tom Brown 夫妇将把个人持有的 Anthropic 股票赠予近 2000 万美国儿童",
+      "original_title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+      "summary": "计划覆盖 2022 至 2026 年出生的美国儿童，通过名为 Trump Account（530A 账户）的未成年人税优账户每人获赠股份。",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+      "category": "行业动态",
+      "published_at": "2026-12-12 02:35 SGT"
+    }
+  ]
+}
